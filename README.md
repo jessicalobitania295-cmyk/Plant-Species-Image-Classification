@@ -204,7 +204,7 @@ Below are the 20 plant species used in this image classification project. Each s
 
 ### 19. Fire Tree
 
-![Fire Tree](images/019_Fire_Tree_Delonix_regia/placeholder.jpg)
+![Fire Tree](images/019_Fire_Tree_Delonix_regia/00001_eurekafarms_324660f8d2c9.jpg)
 
 - Common Name: Fire Tree / Royal Poinciana
 - Scientific Name: Delonix regia
